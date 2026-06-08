@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Habit Tracker</h1>
+
+        <!-- SUMMARY -->
+        <div class="summary">
+            <p>Total Habits: <span id="totalHabits">0</span></p>
+            <p>Done Today: <span id="doneHabits">0</span></p>
+            <p>Completion: <span id="completionRate">0%</span></p>
+        </div>
+
+        <!-- FORM -->
+        <form id="habitForm">
+
+            <div class="form-group">
+                <label for="habitName">Habit Name</label>
+                <input type="text" id="habitName">
+            </div>
+
+            <div class="form-group">
+                <label for="habitTarget">Target Days Per Week</label>
+                <input type="number" id="habitTarget" min="1" max="7">
+            </div>
+
+            <div class="form-group">
+                <label for="habitCategory">Category</label>
+                <select id="habitCategory">
+                    <option value="">Select Category</option>
+                    <option value="Health">Health</option>
+                    <option value="Fitness">Fitness</option>
+                    <option value="Study">Study</option>
+                    <option value="Spiritual">Spiritual</option>
+                </select>
+            </div>
+
+            <button type="submit">Add Habit</button>
+
+            <p id="errorMessage"></p>
+
+        </form>
+
+        <!-- HABIT LIST -->
+        <div id="habitList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
